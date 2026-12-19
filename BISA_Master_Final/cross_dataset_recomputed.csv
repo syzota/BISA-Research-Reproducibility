@@ -1,0 +1,9 @@
+model,dataset,mode,n,correct,accuracy
+mobilenet,TrashNet,native,100,97,0.97
+mobilenet,TrashNet,restricted,100,97,0.97
+mae,TrashNet,native,100,41,0.41
+mae,TrashNet,restricted,100,42,0.42
+mobilenet,RealWaste,native,100,35,0.35
+mobilenet,RealWaste,restricted,100,48,0.48
+mae,RealWaste,native,100,99,0.99
+mae,RealWaste,restricted,100,99,0.99

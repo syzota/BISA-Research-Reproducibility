@@ -1,0 +1,86 @@
+{
+  "class_names": [
+    "Cardboard",
+    "Food Organics",
+    "Glass",
+    "Metal",
+    "Miscellaneous Trash",
+    "Paper",
+    "Plastic",
+    "Textile Trash",
+    "Vegetation"
+  ],
+  "val_acc_raw": 93.27024185068349,
+  "epoch": "33",
+  "mobilenet": {
+    "model_sha256": "411f792d9283c27975e30d264717f1c900e073087429ba631571af6e2c561369",
+    "app_sha256": "2dbfcfff6a2d2c0cefd3997f5820d8864e5c1db452d03a66cab4db2ef723bdb1",
+    "classes": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ]
+  },
+  "mae": {
+    "model_sha256": "d48095d6b863583cdba990b0e27b06eee0952628af1ff972d0eaff47ce2d4557",
+    "app_sha256": "c8bdb7b94a7d2faaf55cbf74f8ac31c73e0f8859b39717c187eba6fddceb9766",
+    "classes": [
+      "Cardboard",
+      "Food Organics",
+      "Glass",
+      "Metal",
+      "Miscellaneous Trash",
+      "Paper",
+      "Plastic",
+      "Textile Trash",
+      "Vegetation"
+    ]
+  },
+  "preprocess_sha256": "dd67891f09263ed2b363fbdee0bda76e15f3493984d54690bd957e5e84713b33",
+  "TrashNet": {
+    "url": "https://huggingface.co/datasets/garythung/trashnet/resolve/main/dataset-resized.zip",
+    "archive_sha256": "c060e8abfe5d6de0578ca15be1ed8ad0794a865d333c3473d53d1d9ad6e38b8c",
+    "inventory": {
+      "cardboard": 403,
+      "glass": 501,
+      "metal": 410,
+      "paper": 594,
+      "plastic": 482,
+      "trash": 137
+    },
+    "selected": 100
+  },
+  "RealWaste": {
+    "url": "https://archive.ics.uci.edu/static/public/908/realwaste.zip",
+    "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3",
+    "inventory": {
+      "cardboard": 461,
+      "foodorganics": 411,
+      "glass": 420,
+      "metal": 790,
+      "miscellaneoustrash": 495,
+      "paper": 500,
+      "plastic": 921,
+      "textiletrash": 318,
+      "vegetation": 436
+    },
+    "selected": 100
+  },
+  "seed": 42,
+  "samples_per_class": 20,
+  "shared_classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "model_weights": "frozen",
+  "mobilenet_variant": "pillow",
+  "script_sha256": "4ee486d6b9c1d004e69f9f42347f9ccc2500625bea111dd9788ad817159ee4e2",
+  "runner_sha256": "d8c6498010db8d7bd23a01aa92eec73a4c3c5cedd44891fdcd76b93295d00bc0",
+  "split_note": "Cross-dataset diagnostic. Training overlap is not fully established."
+}

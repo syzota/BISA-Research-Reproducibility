@@ -1,0 +1,1 @@
+240 images; 208 shared; 51 shared physical groups; 59 all-image groups; 2160 requests; 8 metric/confusion/calibration checks passed; Wilcoxon W=0.0, p=2.3900953516978203e-11; improved=59/59
